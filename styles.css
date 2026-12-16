@@ -1,3 +1,10 @@
 body{
     padding: 12px;
+    margin: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+h2 {color: #174a7e;}
+span{
+    color: #39f300
 }
