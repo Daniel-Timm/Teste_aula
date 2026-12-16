@@ -8,7 +8,5 @@ h2 {color: #174a7e; }
 span :hover{
     color: #39f300;
     background-color: aqua;
-    display: flex;
-    justify-content: center;
     
 }
